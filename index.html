@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HLTV 2.0 — Прототип</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="logo-placeholder.png" alt="HLTV 2.0" class="logo" />
+        <h1>HLTV 2.0</h1>
+      </div>
+
+      <div class="search-wrap">
+        <input id="search" type="search" placeholder="Пошук команд, матчів, гравців..." />
+      </div>
+
+      <nav class="top-nav">
+        <button class="btn ghost" id="btn-upcoming">Заплановані</button>
+        <button class="btn ghost" id="btn-live">Live</button>
+        <button class="btn ghost" id="btn-teams">Команди</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="col-left">
+      <section class="panel" id="live-section">
+        <h2>Live матчі</h2>
+        <div id="live-list" class="match-list"></div>
+      </section>
+
+      <section class="panel" id="upcoming-section">
+        <h2>Заплановані матчі</h2>
+        <div id="upcoming-list" class="match-list"></div>
+      </section>
+    </section>
+
+    <aside class="col-right">
+      <section class="panel small" id="top-teams">
+        <h3>Топ команди</h3>
+        <ul id="teams-list" class="mini-list"></ul>
+      </section>
+
+      <section class="panel small" id="top-players">
+        <h3>Топ гравці</h3>
+        <ul id="players-list" class="mini-list"></ul>
+      </section>
+
+      <section class="panel small" id="about">
+        <h3>Про проєкт</h3>
+        <p>Прототип HLTV 2.0 — сучасний інтерфейс для перегляду матчів, статистики й трансляцій CS2.</p>
+      </section>
+    </aside>
+  </main>
+
+  <!-- Modal for match details -->
+  <div id="match-modal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div id="match-detail"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>HLTV 2.0 — прототип • Автор: [Твоє ім'я] • Готово до демонстрації</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
